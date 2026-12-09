@@ -3,7 +3,7 @@
 Personal blog, published with [GitHub Pages](https://pages.github.com/) and
 [Jekyll](https://jekyllrb.com/) (minima theme).
 
-**Live site:** https://barucijah.github.io/barucijah/
+**Live site:** https://barucijah.github.io/
 
 ## Writing a post
 
@@ -25,5 +25,5 @@ Push to `master` — GitHub Pages builds and deploys automatically.
 ```bash
 bundle install
 bundle exec jekyll serve
-# open http://localhost:4000/barucijah/
+# open http://localhost:4000/
 ```

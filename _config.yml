@@ -4,9 +4,9 @@ description: >-
   GitOps and everything in between.
 author: barucijah
 
-# Site served at https://barucijah.github.io/barucijah
+# Root user site: https://barucijah.github.io
 url: "https://barucijah.github.io"
-baseurl: "/barucijah"
+baseurl: ""
 
 theme: minima
 
