@@ -1,8 +1,9 @@
 ---
 layout: post
 title: "Hello, world"
-date: 2026-12-09 01:30:00 +0100
-categories: meta
+date: 2026-12-09 01:10:00 +0100
+categories: [Meta]
+tags: [meta]
 ---
 
 Welcome to **Barucijah's Blog Tales** — tales from the platform: Kubernetes,

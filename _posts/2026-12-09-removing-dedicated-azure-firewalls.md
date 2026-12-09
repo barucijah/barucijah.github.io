@@ -1,8 +1,9 @@
 ---
 layout: post
 title: "Removing 11 dedicated Azure Firewalls without anyone noticing"
-date: 2026-12-09 01:45:00 +0100
-categories: azure
+date: 2026-12-09 01:20:00 +0100
+categories: [Azure, Cost]
+tags: [azure, firewall, terraform, finops]
 ---
 
 > **Draft** — numbers are real, names are genericized.
