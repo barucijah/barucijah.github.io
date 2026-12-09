@@ -1,0 +1,27 @@
+title: Barucijah's Blog Tales
+description: >-
+  Tales from the platform — Kubernetes, Azure, Terraform,
+  GitOps and everything in between.
+author: barucijah
+
+# Site served at https://barucijah.github.io/barucijah
+url: "https://barucijah.github.io"
+baseurl: "/barucijah"
+
+theme: minima
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+minima:
+  date_format: "%b %-d, %Y"
+
+header_pages:
+  - about.md
+
+# Exclude from the built site
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
